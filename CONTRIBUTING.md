@@ -9,7 +9,7 @@ Please make sure to read and observe our [Contributor Code of Conduct](https://g
 ## Communications
 
 You are welcome to join the [Pulumi Community Slack](https://slack.pulumi.com/) for questions and a community of like-minded folks.
-We discuss features and file bugs on GitHub via [Issues](https://github.com/pulumi/pulumi-az-pipelines-task/issues). You can read about our [public roadmap](https://github.com/orgs/pulumi/projects/44) on the [Pulumi blog](https://www.pulumi.com/blog/relaunching-pulumis-public-roadmap/).
+We discuss features and file bugs on GitHub via [Issues](https://github.com/pulumi/pulumi-az-pipelines-task/issues).
 
 ## Issues
 
@@ -22,6 +22,10 @@ Finally, please limit your pull requests to contain only one feature at a time. 
 ## Submitting a Pull Request
 
 For contributors we use the [standard fork based workflow](https://gist.github.com/Chaser324/ce0505fbed06b947d962): Fork this repository, create a topic branch, and when ready, open a pull request from your fork.
+
+## Releasing a New Version (Pulumi Employees)
+
+To release a new version, sign in to Azure DevOps as `bot@pulumi.com` (the credentials and keys are in 1Password) and follow [Deploying a new release](https://dev.azure.com/pulumi/Pulumi%20Azure%20Pipelines%20Task/_wiki/wikis/Pulumi-Azure-Pipelines-Task.wiki/1/Deploying-a-new-release).
 
 ## Getting Help
 
