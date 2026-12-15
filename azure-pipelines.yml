@@ -17,6 +17,8 @@ stages:
               NODE_VERSION: '16.x'
             Node20:
               NODE_VERSION: '20.x'
+            Node24:
+              NODE_VERSION: '24.x'
         pool:
           vmImage: "ubuntu-latest"
         steps:
